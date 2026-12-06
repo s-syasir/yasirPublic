@@ -1,0 +1,6 @@
+[Unit]
+Description=Export Pi-hole diagnosis messages for node_exporter (pihole_messages.prom)
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /usr/local/bin/pihole_messages_prom.py
