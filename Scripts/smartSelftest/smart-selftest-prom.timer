@@ -1,9 +1,9 @@
 [Unit]
-Description=Refresh SMART self-test metrics every 6h
+Description=Refresh SMART self-test metrics every 15min
 
 [Timer]
 OnBootSec=5min
-OnUnitActiveSec=6h
+OnUnitActiveSec=15min
 
 [Install]
 WantedBy=timers.target

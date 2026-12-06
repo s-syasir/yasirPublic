@@ -2,16 +2,6 @@ services:
   vert:
     container_name: vert
     image: ghcr.io/vert-sh/vert:latest
-    build:
-      context: .
-      args:
-        PUB_HOSTNAME: ${PUB_HOSTNAME:-localhost:5173}
-        PUB_PLAUSIBLE_URL: ${PUB_PLAUSIBLE_URL:-}
-        PUB_ENV: ${PUB_ENV:-production}
-        PUB_DISABLE_ALL_EXTERNAL_REQUESTS: ${PUB_DISABLE_ALL_EXTERNAL_REQUESTS:-false}
-        PUB_VERTD_URL: ${PUB_VERTD_URL:-}
-        PUB_DONATION_URL: ${PUB_DONATION_URL:-https://donations.vert.sh}
-        PUB_STRIPE_KEY: ${PUB_STRIPE_KEY:-<REDACTED>}
     restart: unless-stopped
     labels:
       - "traefik.enable=true"
