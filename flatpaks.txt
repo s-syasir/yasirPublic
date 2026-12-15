@@ -1,3 +1,4 @@
+app.ryujinx.Ryujinx
 app.xemu.xemu
 cc.arduino.IDE2
 ch.protonmail.protonmail-bridge
@@ -37,7 +38,6 @@ io.anytype.anytype
 io.github.gopher64.gopher64
 io.github.jonmagon.kdiskmark
 io.github.punesemu.puNES
-io.github.ryubing.Ryujinx
 io.github.sameboy.SameBoy
 io.github.sharkwouter.Minigalaxy
 io.github.shiiion.primehack
