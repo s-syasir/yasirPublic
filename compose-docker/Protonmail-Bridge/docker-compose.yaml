@@ -1,7 +1,7 @@
 services:
   protonmail-bridge:
     # Self-built from ~/forks/protonmail-bridge-docker (deb/), see Joplin Docker Setup.
-    image: local/protonmail-bridge:3.27.2
+    image: local/protonmail-bridge:3.27.3
     build:
       context: <PATH>
       no_cache: true

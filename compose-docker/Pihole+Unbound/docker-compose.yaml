@@ -37,18 +37,18 @@ services:
     restart: unless-stopped
   unbound:
     container_name: unbound
-    image: mvance/unbound:latest # remember to change this if you're using rpi
+    image: klutchell/unbound:latest
     networks:
       dns_net:
         ipv4_address: <LAN_IP>
     volumes:
-      - <VOLUME>
-      - '<PATH>:/etc/hosts'  # Mounting the hosts file
-#    ports:
-#      - "127.0.0.1:5053:53/tcp"
-#      - "127.0.0.1:5053:53/udp"
+      - './custom.conf.d:/etc/unbound/custom.conf.d:ro'
     healthcheck:
-      test: ["NONE"]
+      test: ['CMD', 'drill-hc', '@127.0.0.1', 'dnssec.works']
+      interval: 30s
+      timeout: 30s
+      retries: 3
+      start_period: 30s
     restart: unless-stopped
 
 networks:
