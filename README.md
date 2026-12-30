@@ -21,7 +21,7 @@ Stacks included: `Actual`, `Arr-Stack-VPN`, `Chromium`, `ConvertX`, `FileWizard`
 ## What's not here, and why
 
 The private repo is ~36k tracked files. The overwhelming majority is excluded by
-policy — **308 files** — not because anything was wrong with them:
+policy — **315 files** — not because anything was wrong with them:
 
 - **`Store/`** — machine-generated backups of `/etc`, `/root` and `/sbin` from every host.
   ~164k files of raw system state. Never published.
